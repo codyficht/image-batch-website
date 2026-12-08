@@ -463,8 +463,7 @@ h3 {
 .value-card,
 .edition-card,
 .pricing-card,
-.quote-card,
-.guide-card {
+.quote-card {
   background: #fff;
   border-radius: 18px;
   border: 1px solid rgba(0, 0, 0, 0.06);
@@ -840,10 +839,6 @@ h3 {
   margin-top: 12px;
 }
 
-.faq-main {
-  background: var(--bg-alt);
-}
-
 .faq-wrap {
   max-width: 692px;
   margin: 0 auto;
@@ -941,8 +936,6 @@ h3 {
 .faq-empty {
   margin-top: 20px;
   padding: 22px 20px;
-  background: #fff;
-  border-radius: 18px;
 }
 
 .faq-group[hidden],
@@ -966,8 +959,6 @@ h3 {
 }
 
 .faq-card {
-  background: #fff;
-  border-radius: 18px;
   padding-left: 20px;
 }
 
@@ -1221,7 +1212,6 @@ h3 {
 .guide-card {
   display: block;
   padding: 24px;
-  border: 1px solid var(--hairline);
   color: inherit;
   text-decoration: none;
 }
@@ -1231,8 +1221,54 @@ h3 {
   color: var(--secondary);
 }
 
-.guide-card:hover {
-  border-color: #b0b0b6;
+.guides-grid > .guide-card,
+.faq-card,
+.faq-empty {
+  background: var(--bg-alt);
+  border: none;
+  border-radius: 18px;
+}
+
+.guides-grid > .guide-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  padding: 24px;
+}
+
+.guides-grid > .guide-card:hover {
+  border: none;
+}
+
+.guide-card-more {
+  margin-top: auto;
+  padding-top: 16px;
+  font-size: 17px;
+  color: var(--link);
+  text-decoration: none;
+}
+
+.guides-grid > .guide-card:focus-visible {
+  outline: 2px solid var(--button);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .guides-grid > .guide-card:hover {
+    background: #ececf0;
+    border: none;
+  }
+
+  .guides-grid > .guide-card:hover .guide-card-more {
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 419px) {
+  .guides-grid > .guide-card {
+    padding: 20px;
+  }
 }
 
 /* Footer */
