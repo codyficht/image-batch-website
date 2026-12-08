@@ -91,13 +91,20 @@
             <p class="lead">Questions, feedback, and ideas for Image-Batch.</p>
         </div>
         <div class="page">
-            <div class="form-embed">
-                <div data-tf-widget="je2cAG1q" data-tf-opacity="100"
-                    data-tf-iframe-props="title=Image-Batch Contact" data-tf-transitive-search-params
-                    data-tf-medium="snippet" style="width:100%;height:700px;"></div>
-                <script src="//embed.typeform.com/next/embed.js"></script>
-            </div>
-            <p class="form-fallback">Form not loading? <a href="https://form.typeform.com/to/je2cAG1q">Open the contact form</a>.</p>
+            <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="03a2a7bc-788d-4040-8688-854f45e4847d">
+                <input type="hidden" name="subject" value="New Image-Batch contact message">
+                <input type="hidden" name="from_name" value="Image-Batch Website">
+                <input type="hidden" name="redirect" value="https://www.image-batch.com/thanks.html">
+                <input type="checkbox" name="botcheck" class="contact-botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" autocomplete="name" required>
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="email" autocomplete="email" required>
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="6" required></textarea>
+                <button type="submit" class="pill contact-send">Send</button>
+            </form>
         </div>
     </main>
     <footer class="site-footer">
@@ -216,6 +223,16 @@
             }
             if (desktop.addEventListener) desktop.addEventListener('change', onDesktopChange);
             else if (desktop.addListener) desktop.addListener(onDesktopChange);
+        })();
+        (function () {
+            var form = document.querySelector('.contact-form');
+            if (!form) return;
+            form.addEventListener('submit', function () {
+                var button = form.querySelector('.contact-send');
+                if (!button) return;
+                button.disabled = true;
+                button.textContent = 'Sending…';
+            });
         })();
         function openAppStore(event) {
             event.preventDefault();

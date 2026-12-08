@@ -1059,14 +1059,75 @@ h3 {
   }
 }
 
-.form-embed {
-  max-width: 720px;
-  margin: 28px auto 0;
+.contact-form {
+  max-width: 600px;
+  margin: 36px auto 0;
+  text-align: left;
 }
 
-.form-fallback {
-  margin-top: 16px;
-  text-align: center;
+.contact-form label {
+  display: block;
+  margin: 22px 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.contact-form label:first-of-type {
+  margin-top: 0;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  display: block;
+  width: 100%;
+  margin: 0;
+  font: inherit;
+  font-size: 17px;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  padding: 11px 14px;
+  box-sizing: border-box;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form input[type="text"]:focus,
+.contact-form input[type="email"]:focus,
+.contact-form textarea:focus {
+  border-color: var(--button);
+  outline: 2px solid var(--button);
+  outline-offset: 1px;
+}
+
+.contact-send {
+  margin-top: 26px;
+  padding: 11px 28px;
+  border: 0;
+  appearance: none;
+  cursor: pointer;
+}
+
+.contact-send:disabled,
+.contact-send:disabled:hover {
+  background: var(--button);
+  opacity: 0.7;
+  cursor: default;
+}
+
+.contact-botcheck {
+  display: none;
+}
+
+@media (max-width: 734px) {
+  .contact-form {
+    margin-top: 28px;
+  }
 }
 
 /* Guides */
