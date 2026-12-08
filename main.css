@@ -4,8 +4,11 @@
   --text: #1d1d1f;
   --secondary: #6e6e73;
   --tertiary: #6e6e73;
+  --answer-text: #515154;
   --bg: #ffffff;
   --bg-alt: #f5f5f7;
+  --tile-bg: #f8f8fa;
+  --tile-bg-hover: #f0f0f3;
   --link: #0066cc;
   --button: #0071e3;
   --button-hover: #0077ed;
@@ -945,7 +948,7 @@ h3 {
 
 .faq-empty p + p {
   margin-top: 8px;
-  color: var(--secondary);
+  color: var(--answer-text);
 }
 
 .faq-group h2 {
@@ -1015,7 +1018,7 @@ h3 {
 .faq-answer {
   max-width: 65ch;
   padding: 0 20px 16px 0;
-  color: var(--secondary);
+  color: var(--answer-text);
   font-size: 17px;
   line-height: 1.47;
 }
@@ -1224,7 +1227,7 @@ h3 {
 .guides-grid > .guide-card,
 .faq-card,
 .faq-empty {
-  background: var(--bg-alt);
+  background: var(--tile-bg);
   border: none;
   border-radius: 18px;
 }
@@ -1256,7 +1259,7 @@ h3 {
 
 @media (hover: hover) and (pointer: fine) {
   .guides-grid > .guide-card:hover {
-    background: #ececf0;
+    background: var(--tile-bg-hover);
     border: none;
   }
 
