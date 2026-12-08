@@ -1778,3 +1778,78 @@ html.nav-lock body {
     transition: none;
   }
 }
+
+/* Contact confirmation. Base styles are the finished mark; motion only adds the entrance. */
+
+.message-sent-mark {
+  display: block;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto;
+  transform-origin: center;
+}
+
+.message-sent h1 {
+  margin-top: 26px;
+}
+
+.message-sent .lead {
+  text-wrap: balance;
+}
+
+.message-sent .pill {
+  margin-top: 30px;
+}
+
+@media (max-width: 734px) {
+  .message-sent-mark {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .message-sent-mark {
+    animation: message-sent-circle 0.35s ease-out both;
+  }
+
+  .message-sent-check {
+    stroke-dasharray: 1;
+    animation: message-sent-draw 0.5s ease-out 0.28s both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .message-sent-mark,
+  .message-sent-check {
+    animation: none;
+  }
+
+  .message-sent-check {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes message-sent-circle {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes message-sent-draw {
+  from {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+  }
+
+  to {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+  }
+}
