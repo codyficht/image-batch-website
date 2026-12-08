@@ -31,15 +31,17 @@ Supported formats: JPEG/JPG, PNG, TIFF, HEIF/HEIC, WebP, and AVIF.
 
 ## Guides
 
-- [Guides](https://www.image-batch.com/guides/): Short how-to guides for Image-Batch: batch resize, compress, convert HEIC to JPG, WebP and AVIF, crop, watermark, rename, and find duplicates on Mac.
+- [Guides](https://www.image-batch.com/guides/): Short how-to guides for Image-Batch: batch resize, compress, convert HEIC to JPG, WebP and AVIF, crop, rotate, watermark, rename, and find duplicates on Mac.
 - [Batch resize images](https://www.image-batch.com/guides/batch-resize-images-mac.html): Resize a folder of photos by width, height, or largest side.
 - [Compress images to a file size](https://www.image-batch.com/guides/compress-images-to-file-size-mac.html): Shrink photos to a target size in KB or MB, or by a percentage.
 - [Convert HEIC to JPG](https://www.image-batch.com/guides/convert-heic-to-jpg-mac.html): Turn a folder of iPhone HEIC photos into JPEG, offline.
 - [Convert images to WebP or AVIF](https://www.image-batch.com/guides/convert-images-to-webp-avif-mac.html): Batch convert photos to WebP, AVIF, and other formats.
 - [Batch crop images](https://www.image-batch.com/guides/batch-crop-images-mac.html): Crop a folder of photos to an aspect ratio or an exact size.
+- [Batch rotate and flip photos](https://www.image-batch.com/guides/batch-rotate-flip-photos-mac.html): Spin photos from -180 to +180 degrees, or flip them vertically or horizontally. Premium.
 - [Batch watermark photos](https://www.image-batch.com/guides/batch-watermark-photos-mac.html): Add a logo or watermark to every photo in a folder.
 - [Batch rename photos](https://www.image-batch.com/guides/batch-rename-files-mac.html): Give a folder of photos a shared name, a count, and a separator.
 - [Find duplicate photos](https://www.image-batch.com/guides/find-duplicate-photos-mac.html): Keep one copy of each photo and collect the unique files.
+- [Use more than one tool](https://www.image-batch.com/guides/use-multiple-tools-on-same-photos-mac.html): Run one tool after another on the same photos, like resize, then compress.
 
 ## Links
 

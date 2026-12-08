@@ -742,6 +742,11 @@ h3 {
   padding-top: 12px;
 }
 
+.bento-copy .link-more + .link-more {
+  margin-top: 8px;
+  padding-top: 0;
+}
+
 @media (hover: hover) and (pointer: fine) {
   .bento-card:hover,
   .more-card:hover {
@@ -1165,6 +1170,30 @@ h3 {
 
 .guide-tips li + li {
   margin-top: 8px;
+}
+
+/* Space between headings, paragraphs, and lists on guide pages only. */
+.guide-page h2 + p,
+.guide-page h3 + p {
+  margin-top: 12px;
+}
+
+.guide-page p + p {
+  margin-top: 12px;
+}
+
+.guide-page h3 {
+  margin-top: 28px;
+}
+
+.guide-page h2 + h3 {
+  margin-top: 16px;
+}
+
+.guide-page p + .guide-tips,
+.guide-page ul + p,
+.guide-page .guide-tips + p {
+  margin-top: 12px;
 }
 
 .related-guides {

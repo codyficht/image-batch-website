@@ -17,19 +17,19 @@
     <meta name="apple-itunes-app" content="app-id=1671363479">
     <title>Find Duplicate Photos on Mac | Image-Batch</title>
     <meta name="description"
-        content="Find and remove duplicate images from a folder on your Mac. Image-Batch keeps one copy of each photo and writes the unique files to a new folder." />
+        content="Find duplicate photos in a folder on your Mac. Unique photos are copied to a new folder. Originals stay unless you replace them." />
     <link rel="canonical" href="https://www.image-batch.com/guides/find-duplicate-photos-mac.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Image-Batch">
     <meta property="og:title" content="Find Duplicate Photos on Mac | Image-Batch">
-    <meta property="og:description" content="Find and remove duplicate images from a folder on your Mac. Image-Batch keeps one copy of each photo and writes the unique files to a new folder.">
+    <meta property="og:description" content="Find duplicate photos in a folder on your Mac. Unique photos are copied to a new folder. Originals stay unless you replace them.">
     <meta property="og:image" content="https://www.image-batch.com/images/social_banner.png?v=3">
     <meta property="og:image:width" content="1920">
     <meta property="og:image:height" content="1024">
     <meta property="og:url" content="https://www.image-batch.com/guides/find-duplicate-photos-mac.html">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Find Duplicate Photos on Mac | Image-Batch">
-    <meta name="twitter:description" content="Find and remove duplicate images from a folder on your Mac. Image-Batch keeps one copy of each photo and writes the unique files to a new folder.">
+    <meta name="twitter:description" content="Find duplicate photos in a folder on your Mac. Unique photos are copied to a new folder. Originals stay unless you replace them.">
     <meta name="twitter:image" content="https://www.image-batch.com/images/social_banner.png?v=3">
     <link href="../main.css" rel="stylesheet" />
     <script type="application/ld+json">
@@ -39,7 +39,7 @@
         {
           "@type": "HowTo",
           "name": "Find duplicate photos on Mac",
-          "description": "Open the Duplicates tab in Image-Batch, select a folder, and click Duplicates. Unique photos are saved in a No Duplicate Images folder. The originals in your selected folder are left as they are, unless you turn on Edit original images.",
+          "description": "Open the Duplicates tab in Image-Batch, select a folder, and click Duplicates. Unique photos are saved in a No Duplicate Images folder. The originals in your selected folder are left as they are, unless you turn on Edit original images (Pro and Premium).",
           "url": "https://www.image-batch.com/guides/find-duplicate-photos-mac.html",
           "image": "https://www.image-batch.com/images/app-duplicates-1200.webp",
           "tool": { "@type": "HowToTool", "name": "Image-Batch" },
@@ -48,7 +48,7 @@
               "@type": "HowToStep",
               "position": 1,
               "name": "Select a folder of images",
-              "text": "Open Image-Batch. In Step 1, leave Folder selected, then select or drag a folder of images. Edited copies go into a new folder named No Duplicate Images inside that folder."
+              "text": "Open Image-Batch. In Step 1, leave Folder selected, then select or drag a folder of images. Unique photos are copied into a new folder named No Duplicate Images inside that folder."
             },
             {
               "@type": "HowToStep",
@@ -123,11 +123,11 @@
                         <span class="crumb crumb-current" aria-current="page">Find duplicate photos on Mac</span>
                     </nav>
                     <h1>Find duplicate photos on Mac</h1>
-                    <p class="guide-lede">Open the Duplicates tab in Image-Batch, select a folder, and click Duplicates. Unique photos are saved in a No Duplicate Images folder. The originals in your selected folder are left as they are, unless you turn on Edit original images.</p>
+                    <p class="guide-lede">Open the Duplicates tab in Image-Batch, select a folder, and click Duplicates. Unique photos are saved in a No Duplicate Images folder. The originals in your selected folder are left as they are, unless you turn on Edit original images (Pro and Premium).</p>
                     <ol class="guide-steps">
                         <li>
                             <span class="step-badge" aria-hidden="true">1</span>
-                            <p>Open Image-Batch. In Step 1, leave Folder selected, then select or drag a folder of images. Edited copies go into a new folder named No Duplicate Images inside that folder.</p>
+                            <p>Open Image-Batch. In Step 1, leave Folder selected, then select or drag a folder of images. Unique photos are copied into a new folder named No Duplicate Images inside that folder.</p>
                         </li>
                         <li>
                             <span class="step-badge" aria-hidden="true">2</span>
@@ -145,16 +145,23 @@
                         </picture>
                         <figcaption>The Duplicates tab, after a scan.</figcaption>
                     </figure>
-                    <h2>Tips</h2>
-                    <ul class="guide-tips">
-                        <li>If you turn on Edit original images (Pro and Premium), duplicate files are deleted from the original folder. Leave this off unless you are sure you want that.</li>
-                        <li>Image-Batch compares the image data, so two files with different names can still be flagged as duplicates if the photos themselves match.</li>
-                    </ul>
+                    <h2>What counts as a duplicate</h2>
+                    <p>Image-Batch compares the picture itself, not the file name, so two files with different names can match. It is built for exact copies, not similar shots. A copy that was edited or re-saved may not match.</p>
+                    <h2>Check how many it will look at</h2>
+                    <p>The batch limit applies here too. Lite looks at up to 3 photos per run, Pro up to 40, and Premium has no limit. A large folder works best with Premium, or in Pro-sized groups. If the folder has more than your plan allows, Image-Batch asks before it continues with the first ones.</p>
+                    <p>Image-Batch only looks at photos directly inside the folder you select. Subfolders are skipped, so put the copies you want compared in that one folder. Photos that are still only in iCloud need to be downloaded to the Mac first.</p>
+                    <h2>Review before you replace</h2>
+                    <p>By default, nothing is deleted. Unique photos are copied to No Duplicate Images, and the Duplicates tab lists the duplicates it found under Detected and Removed Duplicates. The folder you selected stays as it is.</p>
+                    <p>Duplicates are deleted from that folder only when Edit original images (Pro and Premium) is on. Image-Batch asks you to confirm with Replace first, and the alert says this can't be undone.</p>
+                    <p>If a folder named No Duplicate Images is already there, Image-Batch stops. Choose a different output name, which Pro and Premium can do, or remove that folder. On Lite, remove or rename the old folder in Finder first.</p>
+                    <h2>Tidy up first, then edit</h2>
+                    <p>Run Duplicates first, then select No Duplicate Images and run the next tool there, so you don't process the same photo twice. <a href="use-multiple-tools-on-same-photos-mac.html">Use more than one tool</a> shows how to start from an output folder.</p>
                     <h2>Related guides</h2>
                     <div class="related-guides">
                         <a href="batch-rename-files-mac.html">Batch rename photos</a>
                         <a href="batch-resize-images-mac.html">Batch resize images</a>
                         <a href="compress-images-to-file-size-mac.html">Compress images to a file size</a>
+                        <a href="use-multiple-tools-on-same-photos-mac.html">Use more than one tool</a>
                     </div>
         </div>
     </main>
