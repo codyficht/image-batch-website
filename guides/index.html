@@ -32,6 +32,52 @@
     <meta name="twitter:description" content="Short how-to guides for Image-Batch: batch resize, compress, convert HEIC to JPG, WebP and AVIF, crop, watermark, rename, and find duplicates on Mac.">
     <meta name="twitter:image" content="https://www.image-batch.com/images/social_banner.png?v=3">
     <link href="../main.css" rel="stylesheet" />
+    <style>
+        .guides-grid > .guide-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            min-width: 0;
+            padding: 24px;
+            background: var(--bg-alt);
+            border: none;
+            border-radius: 18px;
+        }
+
+        .guides-grid > .guide-card:hover {
+            border: none;
+        }
+
+        .guide-card-more {
+            margin-top: auto;
+            padding-top: 16px;
+            font-size: 17px;
+            color: var(--link);
+            text-decoration: none;
+        }
+
+        .guides-grid > .guide-card:focus-visible {
+            outline: 2px solid var(--button);
+            outline-offset: 2px;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .guides-grid > .guide-card:hover {
+                background: #ececf0;
+                border: none;
+            }
+
+            .guides-grid > .guide-card:hover .guide-card-more {
+                text-decoration: underline;
+            }
+        }
+
+        @media (max-width: 419px) {
+            .guides-grid > .guide-card {
+                padding: 20px;
+            }
+        }
+    </style>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -190,42 +236,52 @@
                         <a class="guide-card" href="batch-resize-images-mac.html">
                             <h2>Batch resize images</h2>
                             <p>Resize a folder of photos by width, height, or largest side.</p>
+                            <span class="guide-card-more">Read the guide<span aria-hidden="true">&nbsp;›</span></span>
                         </a>
                         <a class="guide-card" href="compress-images-to-file-size-mac.html">
                             <h2>Compress images to a file size</h2>
                             <p>Shrink photos to a target size in KB or MB, or by a percentage.</p>
+                            <span class="guide-card-more">Read the guide<span aria-hidden="true">&nbsp;›</span></span>
                         </a>
                         <a class="guide-card" href="convert-heic-to-jpg-mac.html">
                             <h2>Convert HEIC to JPG</h2>
                             <p>Turn a folder of iPhone HEIC photos into JPEG, offline.</p>
+                            <span class="guide-card-more">Read the guide<span aria-hidden="true">&nbsp;›</span></span>
                         </a>
                         <a class="guide-card" href="convert-images-to-webp-avif-mac.html">
                             <h2>Convert images to WebP or AVIF</h2>
                             <p>Batch convert photos to WebP, AVIF, and other formats.</p>
+                            <span class="guide-card-more">Read the guide<span aria-hidden="true">&nbsp;›</span></span>
                         </a>
                         <a class="guide-card" href="batch-crop-images-mac.html">
                             <h2>Batch crop images</h2>
                             <p>Crop a folder of photos to an aspect ratio or an exact size.</p>
+                            <span class="guide-card-more">Read the guide<span aria-hidden="true">&nbsp;›</span></span>
                         </a>
                         <a class="guide-card" href="batch-rotate-flip-photos-mac.html">
                             <h2>Batch rotate and flip photos</h2>
                             <p>Turn a folder of photos upright, or flip them all. Premium.</p>
+                            <span class="guide-card-more">Read the guide<span aria-hidden="true">&nbsp;›</span></span>
                         </a>
                         <a class="guide-card" href="batch-watermark-photos-mac.html">
                             <h2>Batch watermark photos</h2>
                             <p>Add a logo or watermark to every photo in a folder.</p>
+                            <span class="guide-card-more">Read the guide<span aria-hidden="true">&nbsp;›</span></span>
                         </a>
                         <a class="guide-card" href="batch-rename-files-mac.html">
                             <h2>Batch rename photos</h2>
                             <p>Give a folder of photos a shared name, a count, and a separator.</p>
+                            <span class="guide-card-more">Read the guide<span aria-hidden="true">&nbsp;›</span></span>
                         </a>
                         <a class="guide-card" href="find-duplicate-photos-mac.html">
                             <h2>Find duplicate photos</h2>
                             <p>Keep one copy of each photo and collect the unique files.</p>
+                            <span class="guide-card-more">Read the guide<span aria-hidden="true">&nbsp;›</span></span>
                         </a>
                         <a class="guide-card" href="use-multiple-tools-on-same-photos-mac.html">
                             <h2>Use more than one tool</h2>
                             <p>Run one tool after another on the same photos, like resize, then compress.</p>
+                            <span class="guide-card-more">Read the guide<span aria-hidden="true">&nbsp;›</span></span>
                         </a>
                     </div>
         </div>
