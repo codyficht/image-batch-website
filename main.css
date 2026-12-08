@@ -1221,7 +1221,7 @@ h3 {
 
 .guide-card p {
   margin-top: 8px;
-  color: var(--secondary);
+  color: var(--answer-text);
 }
 
 .guides-grid > .guide-card,
