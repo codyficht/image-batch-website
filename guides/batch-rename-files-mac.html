@@ -13,6 +13,7 @@
     </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light">
     <meta name="apple-itunes-app" content="app-id=1671363479">
     <title>Batch Rename Photos on Mac | Image-Batch</title>
     <meta name="description"
@@ -22,14 +23,14 @@
     <meta property="og:site_name" content="Image-Batch">
     <meta property="og:title" content="Batch Rename Photos on Mac | Image-Batch">
     <meta property="og:description" content="Rename a folder of photos on your Mac with a shared name, a count, and a separator. Image-Batch writes the new names into a Renamed Images folder.">
-    <meta property="og:image" content="https://www.image-batch.com/images/social_banner.png?v=2">
+    <meta property="og:image" content="https://www.image-batch.com/images/social_banner.png?v=3">
     <meta property="og:image:width" content="1920">
     <meta property="og:image:height" content="1024">
     <meta property="og:url" content="https://www.image-batch.com/guides/batch-rename-files-mac.html">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Batch Rename Photos on Mac | Image-Batch">
     <meta name="twitter:description" content="Rename a folder of photos on your Mac with a shared name, a count, and a separator. Image-Batch writes the new names into a Renamed Images folder.">
-    <meta name="twitter:image" content="https://www.image-batch.com/images/social_banner.png?v=2">
+    <meta name="twitter:image" content="https://www.image-batch.com/images/social_banner.png?v=3">
     <link href="../main.css" rel="stylesheet" />
     <script type="application/ld+json">
     {
@@ -40,7 +41,7 @@
           "name": "Batch rename photos on Mac",
           "description": "Open the Rename tab, type a New file name, and click Rename. The renamed copies go into a Renamed Images folder.",
           "url": "https://www.image-batch.com/guides/batch-rename-files-mac.html",
-          "image": "https://www.image-batch.com/images/rename.webp",
+          "image": "https://www.image-batch.com/images/app-rename-1200.webp",
           "tool": { "@type": "HowToTool", "name": "Image-Batch" },
           "step": [
             {
@@ -95,46 +96,27 @@
             src="https://www.facebook.com/tr?id=775669077634817&ev=PageView&noscript=1" /></noscript>
 </head>
 
-<body class="guide-doc">
-    <div id="hamburger-menu" class="hamburger">
-        <div class="line-menu line1"></div>
-        <div class="line-menu line2"></div>
-        <div class="line-menu line3"></div>
-    </div>
-    <div id="top-links">
-        <a href="../index.html">Home</a>
-        <a href="../pricing.html">Pricing</a>
-        <a href="index.html" class="highlight">Guides</a>
-        <a href="../privacy.html">Privacy Policy</a>
-        <a href="../faq.html">FAQ</a>
-        <a href="../updates.html">Updates</a>
-        <a href="../contact.html">Contact Us</a>
-    </div>
-    <div id="wrap">
-        <header>
-            <div id="header-container">
-                <a href="../index.html">
-                    <img id="header-logo" src="../images/icon_512x512.webp" alt="Image-Batch App Logo" width="300"
-                        height="300" />
-                </a>
-                <div id="header-text">
-                    <p id="header-title"><a href="../index.html">Image-Batch</a></p>
-                    <p id="header-info">The all-in-one batch photo editor designed for Mac.</p>
-                </div>
-            </div>
-            <div class="app-store-link">
-                <a href="https://apps.apple.com/app/id1671363479?mt=12" rel="noopener" onclick="openAppStore(event)">
-                    <img src="../images/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg"
-                        class="mac-app-store-button" alt="Download Image-Batch on the Mac App Store">
-                </a>
-                <p class="mac-requirement">
-                    <strong>*</strong> Requires macOS 15.0 or later.
-                </p>
-            </div>
-        </header>
-        <main>
-            <div id="content-container-privacy">
-                <div class="privacy-body guide-page">
+<body>
+    <header class="global-nav">
+        <a class="nav-brand" href="../index.html">
+            <img src="../images/icon_512x512.webp" width="28" height="28" alt="">
+            <span>Image-Batch</span>
+        </a>
+        <nav class="nav-links" id="nav-menu" aria-label="Primary">
+            <a href="../index.html">Home</a>
+            <a href="../pricing.html">Pricing</a>
+            <a href="index.html" aria-current="page">Guides</a>
+            <a href="../faq.html">FAQ</a>
+            <a href="../updates.html">Updates</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+            <a class="pill pill-small" href="https://apps.apple.com/app/id1671363479?mt=12" rel="noopener" onclick="openAppStore(event)">Download</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><span class="nav-toggle-icon"></span></button>
+        </div>
+    </header>
+    <main>
+        <div class="guide-page">
                     <nav class="breadcrumb" aria-label="Breadcrumb">
                         <span class="crumb"><a href="../index.html">Home</a><span aria-hidden="true"> /</span></span>
                         <span class="crumb"><a href="index.html">Guides</a><span aria-hidden="true"> /</span></span>
@@ -157,8 +139,11 @@
                         </li>
                     </ol>
                     <figure class="guide-figure">
-                        <img src="../images/rename.webp" alt="The Rename tab in Image-Batch, with a new file name, count position, and separator, on a Mac." width="1582" height="1724" loading="lazy">
-                        <figcaption>The Rename tab, with a new file name and separator.</figcaption>
+                        <picture>
+                            <source type="image/avif" srcset="../images/app-rename-720.avif 720w, ../images/app-rename-1200.avif 1200w" sizes="(max-width: 734px) calc(100vw - 44px), 640px">
+                            <img src="../images/app-rename-1200.webp" srcset="../images/app-rename-720.webp 720w, ../images/app-rename-1200.webp 1200w" sizes="(max-width: 734px) calc(100vw - 44px), 640px" width="1200" height="1367" loading="lazy" decoding="async" alt="The Rename tab in Image-Batch, with a new file name, count position, and separator, on a Mac.">
+                        </picture>
+                        <figcaption>The Rename tab, with a new name and an underscore separator.</figcaption>
                     </figure>
                     <h2>Tips</h2>
                     <ul class="guide-tips">
@@ -171,43 +156,133 @@
                         <a href="find-duplicate-photos-mac.html">Find duplicate photos</a>
                         <a href="convert-heic-to-jpg-mac.html">Convert HEIC to JPG</a>
                     </div>
-                </div>
-            </div>
-        </main>
-    </div>
-    <footer class="footer">
-        <p class="footer-tagline">Batch edit hundreds of images at once. Try Lite free.</p>
-        <div class="app-store-link">
-            <a href="https://apps.apple.com/app/id1671363479?mt=12" rel="noopener" onclick="openAppStore(event)">
-                <img src="../images/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_wht_092917.svg"
-                    class="mac-app-store-button light-version" alt="Download Image-Batch on the Mac App Store">
-            </a>
-            <p class="mac-requirement light-version">Requires macOS 15.0 or later.</p>
         </div>
-        <nav id="btm-links" aria-label="Footer">
-            <a href="index.html">Guides</a>
-            <a href="../pricing.html">Pricing</a>
-            <a href="../faq.html">FAQ</a>
-            <a href="../updates.html">Updates</a>
-            <a href="../privacy.html">Privacy</a>
-            <a href="../contact.html">Contact</a>
-        </nav>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-close">
+            <img class="footer-icon" src="../images/icon_512x512.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <h2>Eight tools. One Mac app.</h2>
+            <p>Start free with Lite. Your photos never leave your Mac.</p>
+            <a class="store-badge" href="https://apps.apple.com/app/id1671363479?mt=12" rel="noopener" onclick="openAppStore(event)">
+                <img src="../images/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg" width="156" height="40" alt="Download Image-Batch on the Mac App Store">
+            </a>
+            <p class="fine">Requires macOS 15 or later.</p>
+        </div>
+        <div class="footer-base">
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="../index.html">Home</a>
+                <a href="../pricing.html">Pricing</a>
+                <a href="index.html">Guides</a>
+                <a href="../faq.html">FAQ</a>
+                <a href="../updates.html">Updates</a>
+                <a href="../privacy.html">Privacy</a>
+                <a href="../contact.html">Contact</a>
+            </nav>
+            <p class="fine">Image-Batch is made by Cody Ficht. Apple, the Apple logo, Mac, macOS, and Mac App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+        </div>
     </footer>
     <script>
-        document.getElementById('hamburger-menu').addEventListener('click', function () {
-            document.getElementById('top-links').classList.toggle('menu-open');
-            document.getElementById('hamburger-menu').classList.toggle('change');
-        });
+        (function () {
+            var nav = document.querySelector('.global-nav');
+            var toggle = document.querySelector('.nav-toggle');
+            var menu = document.getElementById('nav-menu');
+            if (!nav || !toggle || !menu) return;
+            var desktop = window.matchMedia('(min-width: 835px)');
+            var links = menu.querySelectorAll('a');
+
+            function shown(el) {
+                return el.getClientRects().length > 0;
+            }
+
+            var lockedY = 0;
+
+            function restoreScroll() {
+                if (window.scrollY !== lockedY) {
+                    document.documentElement.style.scrollBehavior = 'auto';
+                    window.scrollTo({ top: lockedY, left: 0, behavior: 'instant' });
+                    document.documentElement.style.removeProperty('scroll-behavior');
+                }
+            }
+
+            function lockPage(on) {
+                if (on) {
+                    lockedY = window.scrollY;
+                    var pad = nav.getBoundingClientRect().height;
+                    var gap = Math.max(0, window.innerWidth - document.documentElement.clientWidth);
+                    document.documentElement.style.setProperty('--nav-lock-pad', pad + 'px');
+                    document.documentElement.style.setProperty('--nav-scrollbar', gap + 'px');
+                    document.documentElement.classList.add('nav-lock');
+                } else {
+                    document.documentElement.classList.remove('nav-lock');
+                    document.documentElement.style.removeProperty('--nav-lock-pad');
+                    document.documentElement.style.removeProperty('--nav-scrollbar');
+                    restoreScroll();
+                    requestAnimationFrame(restoreScroll);
+                }
+            }
+
+            function setOpen(open, restoreFocus) {
+                var isOpen = nav.classList.contains('is-open');
+                if (open === isOpen) return;
+                if (open && desktop.matches) return;
+                toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+                if (open) lockPage(true);
+                nav.classList.toggle('is-open', open);
+                if (!open) lockPage(false);
+                if (open) {
+                    if (links[0]) links[0].focus({ preventScroll: true });
+                } else if (restoreFocus) {
+                    toggle.focus({ preventScroll: true });
+                }
+            }
+
+            toggle.addEventListener('click', function () {
+                var willOpen = toggle.getAttribute('aria-expanded') !== 'true';
+                setOpen(willOpen, !willOpen);
+            });
+
+            document.addEventListener('keydown', function (event) {
+                if (!nav.classList.contains('is-open')) return;
+                if (event.key === 'Escape') {
+                    event.preventDefault();
+                    setOpen(false, true);
+                    return;
+                }
+                if (event.key !== 'Tab') return;
+                var items = Array.prototype.filter.call(nav.querySelectorAll('a, button'), shown);
+                if (!items.length) return;
+                var first = items[0];
+                var last = items[items.length - 1];
+                if (event.shiftKey && document.activeElement === first) {
+                    event.preventDefault();
+                    last.focus({ preventScroll: true });
+                } else if (!event.shiftKey && document.activeElement === last) {
+                    event.preventDefault();
+                    first.focus({ preventScroll: true });
+                } else if (items.indexOf(document.activeElement) === -1) {
+                    event.preventDefault();
+                    (event.shiftKey ? last : first).focus({ preventScroll: true });
+                }
+            });
+
+            Array.prototype.forEach.call(links, function (link) {
+                link.addEventListener('click', function () { setOpen(false, false); });
+            });
+
+            function onDesktopChange() {
+                if (desktop.matches) setOpen(false, false);
+            }
+            if (desktop.addEventListener) desktop.addEventListener('change', onDesktopChange);
+            else if (desktop.addListener) desktop.addListener(onDesktopChange);
+        })();
         function openAppStore(event) {
             event.preventDefault();
-            var macAppStoreURL = 'https://apps.apple.com/app/id1671363479?mt=12';
+            var url = 'https://apps.apple.com/app/id1671363479?mt=12';
             var thanksURL = '../thanks.html';
-            var platform = navigator.platform.toUpperCase();
-            if (platform.indexOf('MAC') >= 0 || platform.indexOf('IPAD') >= 0 || platform.indexOf('IPHONE') >= 0) {
-                window.open(macAppStoreURL);
+            var platform = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '').toUpperCase();
+            window.open(url, '_blank', 'noopener');
+            if (platform.indexOf('MAC') >= 0 || platform.indexOf('IOS') >= 0 || platform.indexOf('IPAD') >= 0 || platform.indexOf('IPHONE') >= 0) {
                 window.location.href = thanksURL;
-            } else {
-                window.open(macAppStoreURL, '_blank');
             }
         }
     </script>
