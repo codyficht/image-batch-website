@@ -201,14 +201,11 @@
         <section id="film" class="band" aria-labelledby="film-title">
             <div class="film-inner">
                 <h2 id="film-title">Watch it work</h2>
-                <p class="lead">Drop in a folder of photos, then resize, crop, rename, and add your logo, all from one window.</p>
+                <p class="lead">Resize, compress, convert HEIC to JPEG, and add your logo, one tool at a time. Crop, rotate, rename, and more are just a tab away.</p>
                 <div class="film-frame">
-                    <video controls playsinline preload="none" poster="images/film-overview-poster.webp" width="1920" height="1080" aria-label="Image-Batch film: resizing, cropping, renaming, and adding a logo to a folder of photos">
-                        <source src="images/film-overview.mp4" type="video/mp4">
+                    <video muted loop playsinline preload="none" poster="images/film-homepage-poster.webp" width="1920" height="1080" aria-label="Image-Batch film: one folder of photos resized, compressed, converted from HEIC to JPEG, and watermarked with a logo, one tool at a time">
+                        <source src="images/film-homepage.mp4" type="video/mp4">
                     </video>
-                    <button class="film-play" type="button" aria-label="Play the Image-Batch film">
-                        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8.2 5.4v13.2L19.2 12z"/></svg>
-                    </button>
                 </div>
             </div>
         </section>
@@ -577,29 +574,45 @@
             else if (desktop.addListener) desktop.addListener(onDesktopChange);
         })();
         (function () {
-            var frame = document.querySelector('.film-frame');
-            if (!frame) return;
-            var video = frame.querySelector('video');
-            var play = frame.querySelector('.film-play');
-            if (!video || !play) return;
-            video.removeAttribute('controls');
-            frame.classList.add('is-enhanced');
-            play.addEventListener('click', function () {
-                frame.classList.add('is-playing');
-                video.controls = true;
-                if (video.ended) video.currentTime = 0;
+            var video = document.querySelector('.film-frame video');
+            if (!video) return;
+
+            function mute() {
+                video.muted = true;
+                video.setAttribute('muted', '');
+            }
+            mute();
+
+            var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+            function pauseIfReduced() {
+                if (motion.matches) video.pause();
+            }
+            if (motion.addEventListener) motion.addEventListener('change', pauseIfReduced);
+            else if (motion.addListener) motion.addListener(pauseIfReduced);
+            if (motion.matches) return;
+
+            function play() {
+                mute();
                 var pending = video.play();
-                if (pending && pending.catch) {
-                    pending.catch(function () {
-                        frame.classList.remove('is-playing');
-                        video.removeAttribute('controls');
-                    });
+                if (pending && pending.catch) pending.catch(function () {});
+            }
+
+            if (typeof IntersectionObserver !== 'function') {
+                play();
+                return;
+            }
+
+            var observer = new IntersectionObserver(function (entries) {
+                var entry = entries[0];
+                if (!entry) return;
+                if (motion.matches) {
+                    video.pause();
+                    return;
                 }
-            });
-            video.addEventListener('ended', function () {
-                video.removeAttribute('controls');
-                frame.classList.remove('is-playing');
-            });
+                if (entry.isIntersecting) play();
+                else video.pause();
+            }, { threshold: 0.25 });
+            observer.observe(video);
         })();
         function openAppStore(event) {
             event.preventDefault();

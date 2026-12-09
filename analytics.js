@@ -34,3 +34,43 @@
         } catch (e) {}
     }, true);
 })();
+
+(function () {
+    var video = document.querySelector('#film video');
+    if (!video) return;
+
+    var started = false;
+    var completed = false;
+    var lastTime = 0;
+
+    function send(name) {
+        try {
+            if (typeof window.gtag !== 'function') return;
+            window.gtag('event', name, {
+                page_path: location.pathname,
+                transport_type: 'beacon'
+            });
+        } catch (e) {}
+    }
+
+    video.addEventListener('playing', function () {
+        try {
+            if (started) return;
+            started = true;
+            send('homepage_video_start');
+        } catch (e) {}
+    });
+
+    video.addEventListener('timeupdate', function () {
+        try {
+            if (!started || completed) return;
+            var t = video.currentTime;
+            var reachedEnd = t >= 50;
+            var looped = lastTime >= 50 && t < 1;
+            lastTime = t;
+            if (!reachedEnd && !looped) return;
+            completed = true;
+            send('homepage_video_complete');
+        } catch (e) {}
+    });
+})();
