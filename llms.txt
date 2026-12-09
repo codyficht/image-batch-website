@@ -27,7 +27,7 @@ Supported formats: JPEG/JPG, PNG, TIFF, HEIF/HEIC, WebP, and AVIF.
 
 ## Latest update
 
-4.3.0 (December 7, 2026) makes every tool easier to find: Pro and Premium options are visible in every edition, there is a redesigned Manage Images window, cleaner lists and drop zone icons, a clearer upgrade window, and fixes for same-name files, mismatched file extensions, and a VoiceOver label.
+4.3.1 (December 9, 2026) includes small improvements. The What’s New window now appears only after feature updates.
 
 ## Guides
 
@@ -55,4 +55,4 @@ Supported formats: JPEG/JPG, PNG, TIFF, HEIF/HEIC, WebP, and AVIF.
 - [Mac App Store](https://apps.apple.com/app/id1671363479?mt=12): Download Image-Batch for macOS 15+
 
 Developer: Cody Ficht
-Current version: 4.3.0
+Current version: 4.3.1
