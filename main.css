@@ -374,6 +374,18 @@ h3 {
   margin: 0 auto;
 }
 
+#film {
+  background: #1d1d1f;
+}
+
+#film h2 {
+  color: #f5f5f7;
+}
+
+#film .lead {
+  color: #a1a1a6;
+}
+
 .film-inner {
   max-width: 1060px;
   margin: 0 auto;
@@ -393,7 +405,6 @@ h3 {
   border-radius: 18px;
   overflow: hidden;
   background: #f1f2f7;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
 }
 
 .film-frame video {
